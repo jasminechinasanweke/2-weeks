@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>merchant dashbord</title>
+    <script src="./tailwingcss.js"></script>
+</head>
+
+<body>
+    <div class="w-64 bg-pink-500 shadow-md fixed inset-y-0 left-0">
+        <div class="p-6 border-b">
+            <h1 class="text-2xl font-bold text-white"><a href="./index.html"><img class="w-30" src="./images/100pure-logo_290x.webp" alt="logo"></a></h1>
+        </div>
+        <nav class="p-4 space-y-2 text-white">
+            <a class="block p-2 rounded font-medium" href="./product.html">dashbord</a>
+            <a class="block p-2 rounded font-medium" href="users.html">users</a>
+            <a class="block p-2 rounded font-medium" href="create_product.html">create_product</a>
+            <a class="block p-2 rounded font-medium" href="createuser.html">createuser</a>
+            <a class="block p-2 rounded font-medium" href="create_catigorie.html">create Category</a>
+        </nav>
+    </div>
+    <div class="flex-1 ml-64 p-6">
+        <header class="flex justify-between item-cernter mb-6">
+            <h2 class="text-2xl font-bold">dashbord overview</h2>
+            <div class="flex item-cernter space-x-4">
+                <input type="text" placeholder="seach...." class="p-2 border rounded w-60">
+                <div class="w-10 h-10 bg-pink-200 rounded-full"></div>
+            </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white p-6 rounded shadow">
+                <h3 class="text-pink-500"> Total Product</h3>
+                <p id="total_products" class="text-2xl font-bold">0</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow">
+                <h3 class="text-pink-500"> Total Users</h3>
+                <p id="total_users" class="text-2xl font-bold">0</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow">
+                <h3 class="text-pink-500"> Total Product in cart</h3>
+                <p id="total_tote" class="text-2xl font-bold">0</p>
+            </div>
+        </section>
+        <h3 class="text-xl font-medium mb-4 text-pink-500">Total Customes Transaction</h3>
+        <div class="lg:col-span-2 bg-white rounded shadow p-6" id="total_customer">
+            <table class="w-full text-center">
+                <thead>
+                    <tr class="border-b bg-pink-500 text-black mx-auto">
+                        <th class="py-2">serial number</th>
+                        <th class="py-2">Product</th>
+                        <th class="py-2">Description</th>
+                    </tr>
+                </thead>
+            </table>
+        </div>
+    </div>
+</body>
+<script src="./dashbord.js"></script>
+</html>

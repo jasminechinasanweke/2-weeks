@@ -1,0 +1,463 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+
+.nav_icon {
+    width: 20px;
+}
+
+.list_menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav_link {
+    color: black;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* second */
+.section2 {
+    width: 90%;
+    margin: auto;
+}
+
+.section2_title {
+    text-align: start;
+    text-transform: uppercase;
+    font-weight: lighter;
+    font-size: 25px;
+}
+
+.section2_boxes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.section2_card {
+    width: calc(25% - 10px);
+    padding: 20px;
+    /* box-shadow: 2px 2px 20px rgba(234, 234, 234, 0.5); */
+
+}
+
+.section2_card img {
+    width: 100%;
+}
+
+.section2_card h4 {
+    color: black;
+    font-weight: lighter;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.section2_card p {
+    text-transform: uppercase;
+    font-size: 12px;
+    color: black;
+}
+
+.section2_card span {
+    text-transform: uppercase;
+    font-size: 12px;
+    color: rgba(128, 128, 128, 0.553);
+}
+
+.section2_link {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.section2_link a {
+    padding: 12px 30px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: rgba(128, 128, 128, 0.661);
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.btn {
+    background-color: pink;
+    color: black;
+    /* padding: 30px auto; */
+    cursor: pointer;
+    padding: 15px 35px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: bold
+}
+
+.btn:hover {
+    background-color: rgba(255, 0, 0, 0.61);
+}
+
+/* three */
+
+.banner_s {
+    background-size: cover;
+    display: flex;
+    background-position: center; 
+    gap: 20px;
+}
+
+.banner_c {
+    width: 50%;
+    height: 500px;
+    background-size: cover;
+    background-image: url(./images/Rectangle_174_2.png);
+      text-align: center;
+}
+
+.banner_t {
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+    text-align: center;
+
+
+}
+
+.banner_te1 {
+    font-size: 50px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+
+}
+
+.banner_te2 {
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.banner_btn {
+    background-color: black;
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.banner_ct {
+    width: 50%;
+    height: 500px;
+    background-size: cover;
+    background-image: url(./images/Rectangle_173_4.png);
+    /* margin: auto;
+    padding: 30px; */
+    text-align: center;
+}
+
+
+.banner_st {
+    height: 1000px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    margin-top: 100px;
+
+}
+
+.care {
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    margin-top: 100px;
+    gap: 20px;
+}
+
+.skin {
+    width: 50%;
+    height: 400px;
+    background-size: cover;
+    background-image: url(./images/skincare-bg.png);
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.product {
+    width: 50%;
+    height: 400px;
+    background-size: cover;
+    background-image: url(./images/foudnation-bg.png);
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.swiper2 {
+    background-color: rgba(255, 192, 203, 0.603);
+    margin: 20px 20px;
+}
+
+.swiper5 {
+    justify-content: center;
+    align-items: center;
+    font-size: 35px bold;
+}
+
+.wri {
+    justify-content: center;
+    align-items: center;
+    font-size: 35px bold;
+}
+
+.logo img {
+    width: 80px;
+    height: 60px;
+}
+
+.banner_cd {
+    height: 200px;
+    width: 100%;
+    background-size: cover;
+    background-image: url(./images/Treatments-Desktop.webp);
+}
+
+.home {
+    margin-top: 10px;
+    text-decoration: none;
+    border: none;
+}
+.me{
+position: relative;
+}
+
+.rotate_img {
+    width: 60px;
+    height: auto;
+    animation: spin 5s linear infinite;
+    margin-left: 150px;
+    margin-bottom: 10px;
+    position: absolute;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.section1 {
+    display: flex;
+    gap: 20px;
+    padding: 100px 0px;
+
+}
+
+.section1_image {
+    width: 60%;
+}
+
+.section1_details {
+    width: 40%;
+}
+
+.section1_image img {
+    width: 100%;
+}
+
+.section_details {
+    margin-bottom: 20px;
+}
+
+.details_title {
+    margin-bottom: 20px;
+}
+
+.details_first {
+    font-size: 15px;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.details_second {
+    font-size: 10px;
+    margin-bottom: 2.5rem;
+    line-height: 1.2;
+}
+
+.details_btn {
+    background-color: pink;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.details_btn:hover {
+    background-color: rgba(255, 0, 0, 0.644);
+}
+
+.title_header {
+    margin: 20px 0;
+    padding: 15px 0;
+    border-bottom: 1px solid black;
+}
+
+.title_header h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.projects_section {
+    margin: 50px;
+}
+
+.title_header h5 {
+    margin-bottom: 10px;
+    color: black;
+}
+
+.title_header h4 {
+    margin-bottom: 10px;
+}
+
+.title_header {
+    margin: 20px 0;
+    padding: 15px 0;
+    border-bottom: 1px solid#dede;
+}
+
+.title_header h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.project_house {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 40px 0;
+}
+
+.house {
+    background-size: cover;
+    height: 250px;
+}
+
+.house1 {
+    background-image: url(./images/39930_4936175583310_b0f980aa_63ca_44f8_b31f_046a10fda3cd.jpg);
+}
+
+.house2 {
+    background-image: url(./images/39930_4936175583310_b0f980aa_63ca_44f8_b31f_046a10fda3cd.jpg);
+}
+
+.house3 {
+    background-image: url(./images/39930_4936175583310_b0f980aa_63ca_44f8_b31f_046a10fda3cd.jpg);
+}
+
+.house4 {
+    background-image: url(./images/39930_9926927950_f383278c_b0fd_403d_a0c6_801205e27914.jpg);
+}
+
+.house5 {
+    background-image: url(./images/39930_9926927950_aeefbbb2_66fc_4a1c_b882_4a534c577e52.jpeg);
+}
+
+.house6 {
+    background-image: url(./images/39930_9926927950_f383278c_b0fd_403d_a0c6_801205e27914.jpg);
+}
+
+.house7 {
+    background-image: url(./images/39930_9926906702_b5f00d6e_6d5f_4a74_89b8_fb924110545c.jpg);
+}
+
+.house8 {
+    background-image: url(./images/39930_9926927950_77624084_ad1e_4617_9c9d_b085ec2f36fc.jpg);
+}
+
+.house button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 16px;
+
+}
+.carousel-wrapper{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+.carousel{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.item{
+    min-width: 250px;
+    border-radius: 10px;
+}
+.item img{
+    width: 100%;
+    border-radius: 10px;
+}
+.arrow{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #00000080;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.left{left: 5px;}
+.right{right: 5px;}
+.dots{
+    text-align: center;
+    margin-top: 15px;
+}
+.dot{
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: #bbb;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: backgound 0.3s;
+}
+.dot.active{
+    background: #ff4f9d;
+}
